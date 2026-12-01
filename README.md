@@ -1,7 +1,12 @@
 # Emberwild — a tiny survival game
 
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/akibaratakusei520-source/survival-game-makefun/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/akibaratakusei520-source/survival-game-makefun/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+
 An original entry for the make.fun **best-survival-game-20261130-2200** competition
-("Make the best survival game", $100).
+("Make the best survival game", $100). Competition page:
+https://make.fun/bounty/best-survival-game-20261130-2200
 
 Gather by day. Build before dark. Survive the night.
 
